@@ -1,3 +1,4 @@
+<img width="2172" height="724" alt="ChemoStatELVStudio-banner" src="https://github.com/user-attachments/assets/1882ad40-b563-48a8-9cd3-28ddb666aabc" />
 <div align="center">
 
 <img src="app-icon.png" alt="ChemoStat ELV Studio" width="120" />
