@@ -1,7 +1,7 @@
 <img width="2172" height="724" alt="ChemoStatELVStudio-banner" src="https://github.com/user-attachments/assets/1882ad40-b563-48a8-9cd3-28ddb666aabc" />
 <div align="center">
 
-<img src="app-icon.png" alt="ChemoStat ELV Studio" width="120" />
+<img src="assets/app-icon.png" alt="ChemoStat ELV Studio" width="120" />
 
 # ChemoStat ELV Studio — Version 2.0
 
@@ -32,37 +32,37 @@ The project is based on the research of **Muhammad Shamsul Naim Bin Mohd Sukri a
 
 Explore the three-vessel chemostat, nutrient interaction network, governing equations and parameter tables. Mathematical notation is rendered with offline KaTeX.
 
-![Model description and chemostat schematics](01-model-description.png)
+![Model description and chemostat schematics](assets/01-model-description.png)
 
 ### 2. Step-by-Step ELV Derivation
 
 Follow the reduction from the five-dimensional Monod chemostat model to the two-dimensional ELV model, including conservation variables, Taylor expansion and parameter baselines.
 
-![Step-by-step derivation of the ELV model](02-derivation-taylor.png)
+![Step-by-step derivation of the ELV model](assets/02-derivation-taylor.png)
 
 ### 3. Phase Plane, Basins & Separatrix
 
 Visualise nullclines, equilibria, trajectories, basins of attraction and the saddle separatrix. Click on the phase plane to launch a trajectory from a chosen initial condition.
 
-![Phase plane with tristability, basins and separatrix](03-phase-plane-tristability.png)
+![Phase plane with tristability, basins and separatrix](assets/03-phase-plane-tristability.png)
 
 ### 4. Co-Dimension 1 Bifurcation Analysis
 
 Sweep individual or coupled parameters to inspect equilibrium branches and detected transcritical, saddle-node and Hopf points. The view includes a hysteresis overlay and optional XPPAUT comparison mode.
 
-![Co-dimension 1 bifurcation analysis](04-codim1-bifurcation.png)
+![Co-dimension 1 bifurcation analysis](assets/04-codim1-bifurcation.png)
 
 ### 5. Co-Dimension 2 Parameter Space
 
 Explore pairs of parameters using bifurcation curves and regime maps, with publication-resolution grids and click-to-inspect navigation to other analysis views.
 
-![Co-dimension 2 parameter space analysis](05-codim2-parameter-space.png)
+![Co-dimension 2 parameter space analysis](assets/05-codim2-parameter-space.png)
 
 ### 6. Extended Research Suite — New in v2.0
 
 Launch six prepared research experiments covering mutualism, competition, operational control, biological maps, model reduction and basin resilience. Export a research plan in Markdown.
 
-![Extended research suite](06-extended-research.png)
+![Extended research suite](assets/06-extended-research.png)
 
 ### More Research Tools
 
